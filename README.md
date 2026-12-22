@@ -51,5 +51,4 @@ ChatGPT does not auto-load a `.github/skills/` folder tree. Paste the target ski
 - Include a venue-compliant Declaration of AI Use whenever an LLM assisted with a submission.
 
 
-- `remove-ai-marks` (`/remove-claude-marks`): Multi-vendor provenance & metadata hygiene (Layer A Unicode, Layer B rewrite/watermark reduction, and container/C2PA cleanup). Thin client—requires the HTTP service (`WATERMARKS_SERVICE_URL`, default `http://127.0.0.1:8765`); `service/` and `references/` are not duplicated inside the skill folder.
 
