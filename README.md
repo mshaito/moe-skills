@@ -1,10 +1,3 @@
-
-### Write, finish the rebase, and push
-
-```bash
-cd ~/Projects/moe-skills
-
-cat <<'EOF' > README.md
 # Moe Skills Bundle (`/moe`, `/moe1`, `/moe2`, `/remove-ai-marks`)
 
 Copyediting, humanizing, and provenance-hygiene agent skills for academic manuscripts, technical drafts, and outreach emails. All skills act as hygiene and revision aids, not authorship detectors.
